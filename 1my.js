@@ -12,11 +12,11 @@
 
 var jwDefaults = {
   "aspectratio": "16:9",
-  "autostart": false,
+  "autostart": true,
   "cast": {},
   "controls": true,
   "displaydescription": true,
-  "displaytitle": false,
+  "displaytitle": true,
   "ga": {
     "idstring": "title"
   },
@@ -25,7 +25,7 @@ var jwDefaults = {
   "mute": false,
   "ph": 1,
   "pid": "AeXnLRNE",
-  "playbackRateControls": false,
+  "playbackRateControls": true,
   "preload": "metadata",
   "repeat": false,
   "stretching": "uniform",
