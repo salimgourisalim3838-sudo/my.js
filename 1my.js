@@ -12,20 +12,20 @@
 
 var jwDefaults = {
   "aspectratio": "16:9",
-  "autostart": true,
+  "autostart": false,
   "cast": {},
   "controls": true,
   "displaydescription": true,
-  "displaytitle": true,
+  "displaytitle": false,
   "ga": {
     "idstring": "title"
   },
   "height": 270,
-  "key": "0gTkn1DIoANimehr6CO+SApFm9AkxAAHFY964QMG01mt8Cj+AtuoMzXYfwNsXLwD",
+  "key": "GYwcsZsRoKOtBlBv3M0gpf3mgE6LIHFgipT8tZKcz4uo1qJX+1dWmJ9oesCYzBk5",
   "mute": false,
   "ph": 1,
   "pid": "AeXnLRNE",
-  "playbackRateControls": true,
+  "playbackRateControls": false,
   "preload": "metadata",
   "repeat": false,
   "stretching": "uniform",
